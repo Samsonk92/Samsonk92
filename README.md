@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hi there, I'm Samson  👋 
+<br> <strong> A results-driven data analyst with over five years </strong> of experience leveraging:<br> 1. Microsoft Excel<br> 2. SQL <br> 3. Power BI to deliver actionable insights <br> and support data-driven decision-making.<br> <br> Skilled in Excel for advanced data automation, including pivot tables, Power Query, and VBA.<br> Proficient in SQL for data extraction, transformation, and analysis of complex datasets. 
+
 
 <!--
 **Samsonk92/Samsonk92** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

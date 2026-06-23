@@ -1,5 +1,5 @@
 ## Hi there, I'm Samson  👋 
-<br> <strong> A results-driven data analyst with over five years  of experience leveraging:<br> 1. Microsoft Excel<br> 2. SQL <br> 3. Power BI to deliver actionable insights <br> and support data-driven decision-making.<br> <br> Skilled in Excel for advanced data automation, including pivot tables, Power Query, and VBA.<br> Proficient in SQL for data extraction, transformation, and analysis of complex datasets. </strong>
+<br> <strong> A results-driven data analyst with over five years  of experience leveraging:<br> 1. Microsoft Excel <br> 2. SQL <br> 3. Power BI to deliver actionable insights <br> and support data-driven decision-making.<br> <br> Skilled in Excel for advanced data automation, including pivot tables, Power Query, and VBA.<br> Proficient in SQL for data extraction, transformation, and analysis of complex datasets. </strong> 
 
 
 
